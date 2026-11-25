@@ -21,7 +21,6 @@ public class StackOps2 {
         arr[top]=0;
 
         return data;
-
     }
     public int peek(){
         return arr[top--];
